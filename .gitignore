@@ -1,0 +1,8 @@
+build/
+build-*/
+dist/
+output/
+tmp/
+*.o
+*.ppm
+__pycache__/
